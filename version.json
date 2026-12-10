@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "url": "https://github.com/onepro182/PingTaxi_Central_Update/releases/download/v1.0.0/PingTaxiCentral-1.0.0-win64.zip",
-  "sha256": "a0ef0c31b0b71e804e856906982c0642997bb02468dac131612dc6a7a86f670b",
+  "url": "https://github.com/onepro182/PingTaxi_Central_Update/releases/download/v1.0.0/PingTaxiCentral-1.0.0-win64.zip?d=1796911901",
+  "sha256": "ca501ccffb2e0e23c1b756b4561710cd91674c02de50b6a29ed24aa21ac52185",
   "notes": "PingTaxi Central 1.0.0: mapa de flota, registro de viajes y rechazos, verificacion de conductores e informe exportable.",
   "published": "2026-12-10"
 }
